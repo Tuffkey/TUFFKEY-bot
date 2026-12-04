@@ -88,7 +88,7 @@ async def daily(interaction: discord.Interaction):
                 ephemeral=True,
             )
             return
-        reward = 500
+        reward = 67676767
         db.execute(
             "UPDATE users SET balance = balance + ?, last_daily = ? WHERE user_id = ?",
             (reward, now, interaction.user.id),
@@ -98,7 +98,7 @@ async def daily(interaction: discord.Interaction):
 
 @bot.tree.command(name="work", description="Work to earn some coins")
 async def work(interaction: discord.Interaction):
-    reward = random.randint(100, 350)
+    reward = random.randint(676767, 696969)
     change_balance(interaction.user.id, reward)
     jobs = ["fixed a server bug", "delivered pizza", "built a website", "won a coding contest"]
     await interaction.response.send_message(
